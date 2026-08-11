@@ -152,7 +152,7 @@ msgspec==0.21.1
 multidict==6.7.1
 multiprocess==0.70.19
 mypy_extensions==1.1.0
-narwhals==2.23.0
+narwhals==2.24.0
 nbclient==0.10.4
 nbconvert==7.17.1
 nbformat==5.10.4
